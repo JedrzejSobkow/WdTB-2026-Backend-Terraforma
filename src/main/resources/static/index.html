@@ -68,6 +68,8 @@
     <ul>
       <li><b>LAB 01:</b> Nazwa projektu, konta zespołu, wizytówka</li>
       <li><b>LAB 02:</b> Encje i dane startowe: <code>zone</code> (territory), <code>installation</code> (infrastructure), <code>project</code> (projects, z klasą wbudowaną <code>ProjectTarget</code>)</li>
+      <li><b>LAB 03:</b> Relacje między tabelami: <code>@ManyToOne</code> (installation i project → zone, project → manager), <code>@OneToMany</code> (<code>Zone.installations</code>), <code>@OneToOne</code> (maintenance_ticket → measurement), wiele-do-wielu projekt ↔ instalacja (<code>ProjectInstallation</code>), <code>SCHEMAT.md</code></li>
+      <li><b>LAB 04:</b> Repozytoria (Installation, MaintenanceTicket, ProjectInstallation, Project, Zone) i pytania inwestora: P1 instalacje w strefach o danym statusie, P2 instalacje ze zgłoszeniami w okresie, P3 zużycie energii na projekt</li>
     </ul>
     <p class="muted">Na kolejnych laboratoriach dopisujcie tu kolejne punkty.</p>
   </section>
