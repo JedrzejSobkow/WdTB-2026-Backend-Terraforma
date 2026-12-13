@@ -80,4 +80,9 @@ public class Project {
     public BigDecimal getEnergyBudgetKwh() { return energyBudgetKwh; }
     public LocalDate getDeadline() { return deadline; }
     public ProjectStatus getStatus() { return status; }
+
+    // zmiana statusu: dozwolone przejścia sprawdza serwis (cykl życia projektu)
+    public void changeStatus(ProjectStatus newStatus) {
+        this.status = newStatus;
+    }
 }
