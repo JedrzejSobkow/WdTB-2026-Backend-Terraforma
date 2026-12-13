@@ -70,6 +70,7 @@
       <li><b>LAB 02:</b> Encje i dane startowe: <code>zone</code> (territory), <code>installation</code> (infrastructure), <code>project</code> (projects, z klasą wbudowaną <code>ProjectTarget</code>)</li>
       <li><b>LAB 03:</b> Relacje między tabelami: <code>@ManyToOne</code> (installation i project → zone, project → manager), <code>@OneToMany</code> (<code>Zone.installations</code>), <code>@OneToOne</code> (maintenance_ticket → measurement), wiele-do-wielu projekt ↔ instalacja (<code>ProjectInstallation</code>), <code>SCHEMAT.md</code></li>
       <li><b>LAB 04:</b> Repozytoria (Installation, MaintenanceTicket, ProjectInstallation, Project, Zone) i pytania inwestora: P1 instalacje w strefach o danym statusie, P2 instalacje ze zgłoszeniami w okresie, P3 zużycie energii na projekt</li>
+      <li><b>LAB 05:</b> API REST projektów (<code>/api/projects</code>): serwisy i kontrolery w warstwach <code>application</code> i <code>web</code>, DTO zamiast encji, lista i dodawanie z walidacją (201), projekt po id, raport zużycia energii (P3), wyszukiwanie po statusie, zmiana statusu (PATCH) i wspólna obsługa błędów <code>ApiErrors</code> (<code>ProblemDetail</code>: 404 i 409)</li>
     </ul>
     <p class="muted">Na kolejnych laboratoriach dopisujcie tu kolejne punkty.</p>
   </section>
